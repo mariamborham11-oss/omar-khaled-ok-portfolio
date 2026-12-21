@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="O.K. — Omar Khaled">
+  <defs>
+    <linearGradient id="chrome" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.3" stop-color="#b9bfc5"/>
+      <stop offset="0.52" stop-color="#f4f6f8"/>
+      <stop offset="0.75" stop-color="#7f858b"/>
+      <stop offset="1" stop-color="#d9dde1"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#6b1626" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#050506" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#050506"/>
+  <ellipse cx="600" cy="300" rx="540" ry="320" fill="url(#glow)"/>
+  <text x="600" y="305" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="210" font-weight="700" fill="url(#chrome)">O.K&#8482;</text>
+  <text x="600" y="385" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="46" letter-spacing="12" fill="#d9dde1">OMAR KHALED</text>
+  <text x="600" y="445" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#9aa0a6">Telling stories through film, sound &amp; music.</text>
+  <rect x="540" y="488" width="120" height="3" fill="#9c2338"/>
+</svg>
